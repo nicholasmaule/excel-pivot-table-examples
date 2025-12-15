@@ -38,7 +38,7 @@ Examples of data elements include:
 - Interpreting summarized data for insights
 
 ## How to Use
-1. Download the Excel file from this repository
+1. Download the Excel file from this repository (click view raw)
 2. Open the file in Microsoft Excel
 3. Refresh the PivotTables if prompted
 4. Use filters and charts to explore the data
